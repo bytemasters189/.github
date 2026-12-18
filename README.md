@@ -1,5 +1,3 @@
-# .github
-Byte Masters Organization Profile
 \<h1 align="center">🚀 Byte Masters\</h1>
 
 \<h3 align="center">Building Software. Empowering Developers. Shaping the Future.\</h3>
